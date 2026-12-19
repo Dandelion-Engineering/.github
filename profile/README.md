@@ -13,6 +13,8 @@ The public repositories preserve that learning process, including unfinished pro
 
 ## Projects
 
+**[Qwen as a CAD Engineer](https://github.com/Dandelion-Engineering/Qwen-as-a-CAD-Engineer)**: A local Qwen agent built and repaired an editable FreeCAD model of a small steam engine. Includes the CAD files, mouse-drag tests, and a record of what still needed fixing.
+
 **[Flexible Assembly Cell](https://github.com/Dandelion-Engineering/Flexible-Assembly-Cell-Showcase)**: Codex wrote two assembly routines for a simulated robot arm to run on its own. Includes videos of the screw failures and passing runs, plus the original and revised routines.
 
 **[Codex Robot Arm Design](https://github.com/Dandelion-Engineering/Codex-Robot-Arm-Design)**: Codex designed a benchtop robot arm in FreeCAD, sourced parts, and ran structural analyses. Includes editable CAD and FEM files and the original prompts.
@@ -32,6 +34,7 @@ These repositories document early experiments with AI-assisted research. Their r
 
 ## Collaboration tools
 
+- **[Collaboration Station vFlow](https://github.com/Dandelion-Engineering/Collaboration-Station-vFlow)** (current version; start here): a Markdown template for one primary AI agent. Task records and checkpoints let a fresh session pick up where the last one left off.
 - **[Collaboration Station 2.0](https://github.com/Dandelion-Engineering/Collaboration-Station-2.0)**: a general-purpose framework for keeping context, decisions, and work inspectable across long-running projects. It supports collaboration; it does not guarantee the quality of the work produced.
 - **[Collaboration Station (original)](https://github.com/Dandelion-Engineering/Collaboration-Station)**: the original general-purpose human–AI collaboration framework, now archived and preserved for reference.
 - **[Collaboration Station Research 2.0](https://github.com/Dandelion-Engineering/Collaboration-Station-Research-2.0)**: an experimental research-specific template. Dandelion Engineering considers it likely unsuitable for actual scientific research in its current form. It remains available as an experiment to learn from, not a recommended research workflow.
@@ -46,4 +49,4 @@ Dandelion Engineering is run by Randy Crespo. Questions, critique, and conversat
 - [LinkedIn](https://www.linkedin.com/in/randy-crespo)
 - Email: randy@dandelionengineering.com
 
-*This profile text was drafted by AI. Updated October 2026.*
+*This profile text was drafted by AI. Updated December 2026.*
