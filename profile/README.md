@@ -34,7 +34,7 @@ These repositories document early experiments with AI-assisted research. Their r
 
 ## Collaboration tools
 
-- **[Collaboration Station vFlow](https://github.com/Dandelion-Engineering/Collaboration-Station-vFlow)** (current version): a shared filesystem for humans and AI agents working on long-running projects. It keeps context, decisions, and work together so collaboration can continue across sessions.
+- **[Collaboration Station vFlow](https://github.com/Dandelion-Engineering/Collaboration-Station-vFlow)** (current version): a shared filesystem for humans and AI agents working on long-running projects. It keeps context, decisions, and work together so collaboration can continue with fresh agents.
 - **[Collaboration Station 2.0](https://github.com/Dandelion-Engineering/Collaboration-Station-2.0)**: a general-purpose framework for keeping context, decisions, and work inspectable across long-running projects. It supports collaboration; it does not guarantee the quality of the work produced.
 - **[Collaboration Station (original)](https://github.com/Dandelion-Engineering/Collaboration-Station)**: the original general-purpose human–AI collaboration framework, now archived and preserved for reference.
 - **[Collaboration Station Research 2.0](https://github.com/Dandelion-Engineering/Collaboration-Station-Research-2.0)**: an experimental research-specific template. Dandelion Engineering considers it likely unsuitable for actual scientific research in its current form. It remains available as an experiment to learn from, not a recommended research workflow.
